@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Corpus Retriever</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+    background: #fffaf5;
+    color: #211a12;
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 { font-size: 30px; letter-spacing: -0.01em; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 38px 0 10px; }
+  .meta { color: #6b6157; font-size: 14px; margin: 0 0 30px; }
+  .summary {
+    background: #fff;
+    border: 1px solid #ece7e0;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 0 0 8px;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  a { color: #c2510c; }
+  code { background: #f1ece5; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  footer { margin-top: 52px; padding-top: 18px; border-top: 1px solid #ece7e0; color: #8a8073; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">
+  Corpus Retriever (Chrome extension)<br>
+  Effective date: 30 July 2026<br>
+  Contact: <a href="https://github.com/corpus-hub/corpus-retriever/issues">github.com/corpus-hub/corpus-retriever/issues</a>
+</p>
+
+<p class="summary">
+  <strong>Corpus Retriever does not collect your data.</strong> There is no analytics, no
+  tracking, no account, and no server operated by the developer. Nothing you do in this
+  extension is reported to us, because there is nowhere for it to be reported to.
+</p>
+
+<h2>What the extension stores</h2>
+<p>
+  One value: a randomly generated identifier, created the first time the extension needs one.
+  You are never asked for it, and it is not derived from anything about you or your browser.
+</p>
+<p>
+  It is stored using Chrome&rsquo;s own extension storage, which means it lives in your
+  browser profile. It is never transmitted to the developer.
+</p>
+<p>
+  It exists because two open-access services &mdash; Unpaywall and the PubMed Central ID
+  converter &mdash; require a contact address with each API request and reject requests that
+  omit one. They use it for rate limiting and to reach whoever is generating unusual load. The
+  extension satisfies that requirement without asking you for a real address: it sends
+  something of the form <code>word.word12@corpus-hub.github.io</code>, where the first part is
+  random and the domain points at this project.
+</p>
+<p>
+  It is deliberately <strong>not</strong> a fingerprint of your browser. A fingerprint is built
+  from a small enough set of values to be worked backwards, and it would identify you across
+  unrelated websites. A random identifier tells those two services which installation is
+  asking and nothing whatsoever about the person using it.
+</p>
+<p>
+  It stays the same between requests on purpose. A fresh one each time would be
+  indistinguishable from evading a rate limit, and would leave those services unable to slow
+  down one installation without blocking everybody. It is sent only to those two services, and
+  only as part of a request you started.
+</p>
+<p>
+  Removing the extension removes it.
+</p>
+
+<h2>What the extension transmits, and to whom</h2>
+<p>
+  When you paste an identifier and click Download, the extension sends that identifier to
+  academic sources in order to locate the paper:
+</p>
+<ul>
+  <li>
+    <strong>Open-access indexes</strong> &mdash; Crossref, Unpaywall, OpenAlex, PubMed
+    Central, arXiv. These are queried first because they are fast and freely readable.
+  </li>
+  <li>
+    <strong>Repository mirrors</strong> &mdash; Sci-Hub, Anna&rsquo;s Archive and LibGen, when
+    no open-access copy was found. Only the identifier you entered is sent. These are
+    third-party sites with no connection to this project, and what they do with a request is
+    governed by them and not by this policy.
+  </li>
+  <li>
+    <strong>Publisher websites</strong> &mdash; only the publishers listed in the
+    extension&rsquo;s permissions, and only when nothing above produced the paper.
+  </li>
+</ul>
+<p>
+  These requests contain the identifier you entered. Requests to Unpaywall and PubMed Central
+  also contain the random identifier described above. Each of these services has its own
+  privacy policy, and their handling of the request is governed by it rather than by this one.
+</p>
+<p>
+  Requests to publisher websites are made from your browser using your existing session with
+  that publisher, exactly as if you had opened the page yourself. This is how the extension
+  retrieves papers your institution or account already entitles you to read. The extension
+  does not log in for you, does not store credentials, and cannot obtain a paper you could
+  not obtain by hand.
+</p>
+
+<h2>What the extension does not do</h2>
+<ul>
+  <li>It does not collect or transmit your browsing history.</li>
+  <li>
+    It does not read the content of pages you visit. It never injects scripts into pages you
+    opened yourself &mdash; only into pages it opened itself, on the domains listed in its
+    permissions, during a download you started, and only to find the link to the file.
+  </li>
+  <li>It does not track you across sites.</li>
+  <li>It does not sell or share data with third parties.</li>
+  <li>It does not use your data for advertising, credit assessment, or lending.</li>
+  <li>
+    It does not send anything to the developer, who operates no server for this extension.
+  </li>
+</ul>
+
+<h2>Downloaded files</h2>
+<p>
+  Retrieved PDFs are handed to Chrome&rsquo;s own download manager and saved to your Downloads
+  folder. The extension does not keep a copy, does not index them, and does not report what
+  you downloaded to anyone.
+</p>
+
+<h2>The optional desktop companion</h2>
+<p>
+  The extension can optionally be driven by Corpus Studio, a desktop research application by
+  the same developer, over Chrome&rsquo;s native messaging channel. This is a connection to a
+  program on your own computer, not to the internet. If that application is not installed,
+  the channel is never used. Papers requested this way are saved to your Downloads folder in
+  the same way.
+</p>
+
+<h2>Children</h2>
+<p>This extension is a research tool and is not directed at children.</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  If the extension&rsquo;s data handling ever changes, this policy will be updated and its
+  effective date changed before the change takes effect, and the change will be disclosed to
+  users.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy, or requests relating to data, can be raised at
+  <a href="https://github.com/corpus-hub/corpus-retriever/issues">github.com/corpus-hub/corpus-retriever/issues</a>.
+</p>
+
+<footer>
+  Corpus Retriever &middot; <a href="https://github.com/corpus-hub/corpus-retriever">github.com/corpus-hub/corpus-retriever</a>
+</footer>
+
+</body>
+</html>
